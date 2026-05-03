@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "Advanced-Load-Balancer-Simulator.exe"
+  "Advanced-Load-Balancer-Simulator.exe.manifest"
+  "Advanced-Load-Balancer-Simulator.pdb"
+  "Advanced-Load-Balancer-Simulator_autogen/3YJK5W5UP7/qrc_resources.cpp"
+  "Advanced-Load-Balancer-Simulator_autogen/mocs_compilation.cpp"
+  "Advanced-Load-Balancer-Simulator_autogen/timestamp"
+  "Advanced-Load-Balancer-Simulator_autogen"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator_autogen.dir/ParseCache.txt"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/Advanced-Load-Balancer-Simulator_autogen/3YJK5W5UP7/qrc_resources.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/Advanced-Load-Balancer-Simulator_autogen/3YJK5W5UP7/qrc_resources.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/Advanced-Load-Balancer-Simulator_autogen/mocs_compilation.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/Advanced-Load-Balancer-Simulator_autogen/mocs_compilation.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Core/LoadBalancer.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Core/LoadBalancer.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Core/SystemMonitor.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Core/SystemMonitor.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Network/VirtualServer.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Network/VirtualServer.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Network/VirtualServerFactory.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Network/VirtualServerFactory.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Strategies/IPHashStrategy.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Strategies/IPHashStrategy.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Strategies/RoundRobinStrategy.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Strategies/RoundRobinStrategy.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Strategies/WeightedLeastConnectionStrategy.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/Strategies/WeightedLeastConnectionStrategy.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/UI/MainWindow.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/UI/MainWindow.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/UI/NetworkTopologyView.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/UI/NetworkTopologyView.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/UI/ServerMetricsChart.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/UI/ServerMetricsChart.cpp.obj.d"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/main.cpp.obj"
+  "CMakeFiles/Advanced-Load-Balancer-Simulator.dir/src/main.cpp.obj.d"
+  "libAdvanced-Load-Balancer-Simulator.dll.a"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/Advanced-Load-Balancer-Simulator.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

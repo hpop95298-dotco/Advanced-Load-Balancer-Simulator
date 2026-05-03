@@ -1,0 +1,25 @@
+{
+	"BUILD_DIR" : "C:/Users/Ahmed Anter/Documents/Advanced-Load-Balancer-Simulator/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/Advanced-Load-Balancer-Simulator_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Users/Ahmed Anter/Documents/Advanced-Load-Balancer-Simulator/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Users/Ahmed Anter/Documents/Advanced-Load-Balancer-Simulator/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Users/Ahmed Anter/Documents/Advanced-Load-Balancer-Simulator",
+	"CMAKE_SOURCE_DIR" : "C:/Users/Ahmed Anter/Documents/Advanced-Load-Balancer-Simulator",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "MinGW Makefiles",
+	"INCLUDE_DIR" : "C:/Users/Ahmed Anter/Documents/Advanced-Load-Balancer-Simulator/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/Advanced-Load-Balancer-Simulator_autogen/include",
+	"INPUTS" : 
+	[
+		"C:/Users/Ahmed Anter/Documents/Advanced-Load-Balancer-Simulator/resources/styles.qss"
+	],
+	"LOCK_FILE" : "C:/Users/Ahmed Anter/Documents/Advanced-Load-Balancer-Simulator/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/Advanced-Load-Balancer-Simulator_autogen.dir/AutoRcc_resources_3YJK5W5UP7_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "resources" ],
+	"OUTPUT_CHECKSUM" : "3YJK5W5UP7",
+	"OUTPUT_NAME" : "qrc_resources.cpp",
+	"RCC_EXECUTABLE" : "C:/Qt/6.11.0/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "C:/Users/Ahmed Anter/Documents/Advanced-Load-Balancer-Simulator/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/Advanced-Load-Balancer-Simulator_autogen.dir/AutoRcc_resources_3YJK5W5UP7_Used.txt",
+	"SOURCE" : "C:/Users/Ahmed Anter/Documents/Advanced-Load-Balancer-Simulator/resources/resources.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}
